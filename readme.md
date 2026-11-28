@@ -19,6 +19,8 @@ Este repositório refere-se a aplicação frontend **MyApp** usada para verifica
 
 ## Rodando a aplicação frontend no seu PC
 
+> Requisito: Node.js 18.17 ou superior (testado no Node.js 26 LTS). Use o `npm`: o repositório não usa mais o Yarn.
+
 Faça um clone deste repositório e instale no seu ambiente de desenvolvimento usando o seguinte comando no seu terminal (escolha um diretório apropriado):
 
 ```shell
